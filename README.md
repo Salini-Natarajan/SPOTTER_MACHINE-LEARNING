@@ -27,7 +27,7 @@ Jan–Aug: training (38,477); September: model selection (4,670); Jan–Sep: ref
 - `december_predictions.csv`: 31 fixed-route daily predictions
 - `scorer_results/candidate_december.png`: official chart
 - `results/metrics.json`: measured model results
-- `reports/report.pdf`: technical assessment report
+
 
 Limitations: only ten months of history, eight unseen pickup cities in validation, annual seasonality not established, extreme targets dominate RMSE, no exhaustive hyperparameter search. The December forecast is extrapolation, not measured accuracy. Review assessment AI-use and data-sharing rules before publishing or submitting.
 
